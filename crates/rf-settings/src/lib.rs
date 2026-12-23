@@ -934,7 +934,7 @@ impl Default for MenuPrefs {
             convert: true,
             convert_ring: true,
             tags: true,
-            note: false,
+            note: true,
             select: true,
             shelf: true,
             terminal: true,

@@ -3568,5 +3568,11 @@
  "6fe48a88": "¿Cerrar sesión ahora?",
  "ee713f98": "rustyfiles pasa a ser el shell de Windows al cerrar sesión e iniciarla de nuevo. Guarde antes su trabajo abierto.",
  "bbecf93b": "Cambiar el nombre de un elemento nuevo de inmediato",
- "11bab896": "Después de crear un archivo o una carpeta nuevos, abra de inmediato su nombre para editarlo, con el nombre seleccionado. Desactivado: el elemento nuevo solo queda seleccionado."
+ "11bab896": "Después de crear un archivo o una carpeta nuevos, abra de inmediato su nombre para editarlo, con el nombre seleccionado. Desactivado: el elemento nuevo solo queda seleccionado.",
+ "8c3dc72a": "Nota",
+ "db3c9d6a": "Nota…",
+ "35eb14c8": "Vacía el cuadro para borrar la nota",
+ "4f7167fb": "No se pudieron leer las notas de esta carpeta.",
+ "b1663a14": "Esta nota cambió mientras escribías. Si guardas, la tuya reemplaza lo que dice ahora:",
+ "c274899b": "No se pudo guardar la nota."
 }
